@@ -61,7 +61,7 @@ echo $user->login; // Snoo
 
 find will return a Model matching your request.
 
-If there is only one entry matching, it will return a Model, otherwise it will return an array of models.
+If there is only one entry matching, it will return a Model, otherwise it will return an array of models. Except if the second argument is set to true, then it will always return an array.
 
 find has two distinct behaviour.
 
