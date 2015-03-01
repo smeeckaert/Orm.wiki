@@ -57,7 +57,7 @@ $user        = new \Api\Model\User(array('login' => 'Snoo');
 echo $user->login; // Snoo
 ```
 
-### Model find(mixed)
+### find(mixed)
 
 find will return a Model matching your request
 
