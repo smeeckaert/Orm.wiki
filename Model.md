@@ -59,7 +59,9 @@ echo $user->login; // Snoo
 
 ### find(mixed)
 
-find will return a Model matching your request
+find will return a Model matching your request.
+
+If there is only one entry matching, it will return a Model, otherwise it will return an array of models.
 
 find has two distinct behaviour.
 
