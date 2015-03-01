@@ -15,6 +15,7 @@ $password = 'YOUR_PASSWORD';
 
 ## Documentation
 [Model](https://github.com/smeeckaert/orm/wiki/Model)
+
 [Relations](https://github.com/smeeckaert/orm/wiki/Relations)
 
 
